@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">PasswordVault</string>
+    <string name="title_activity_entry_list_activty">EntryListActivty</string>
+</resources>
